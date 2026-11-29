@@ -1,4 +1,3 @@
-// js/router.js
 import { loadJSON, setAppVersion } from './loader.js';
 
 export async function initRouter(viewSlot) {

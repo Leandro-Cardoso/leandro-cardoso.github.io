@@ -19,6 +19,10 @@
       "view": "contacts",
       "pageTitle": "Contatos | Leandro Cardoso DEV"
     },
+    "/resume": {
+      "view": "resume",
+      "pageTitle": "Curriculo | Leandro Cardoso DEV"
+    },
     "/blog": {
       "view": "blog",
       "pageTitle": "Blog | Leandro Cardoso DEV"
