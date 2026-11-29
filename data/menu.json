@@ -20,7 +20,7 @@
     "href": "#/contacts"
   },
   {
-    "label": "Gerar Currículo",
+    "label": "Currículo",
     "route": "/resume",
     "href": "#/resume"
   },
